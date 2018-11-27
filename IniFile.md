@@ -1,5 +1,3 @@
-# IniFile
-
 ## Attributes
 
 * properties = {name:IniProperty}
