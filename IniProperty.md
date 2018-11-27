@@ -8,4 +8,4 @@
 
 ## Methods
 
-* __init__(section_name, option_name, option_type)
+* `__init__(section_name, option_name, option_type)`
