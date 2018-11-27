@@ -5,7 +5,8 @@
 
 ## Properties
 
-* calls add_resource_control_properties()
+* calls
+  * add_resource_control_properties()
 
 ## Methods
 
