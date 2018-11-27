@@ -1,4 +1,8 @@
-## Attributes
+## Description
+
+Describes a line within an [IniFile](IniFile).
+
+## Variables
 
 * comments - [str]
 * name - str
