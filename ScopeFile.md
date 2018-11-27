@@ -5,8 +5,9 @@
 
 ## Properties
 
-* calls add_kill_properties()
-* calls add_resource_control_properties()
+* calls
+  * add_kill_properties()
+  * add_resource_control_properties()
 
 ## Methods
 
