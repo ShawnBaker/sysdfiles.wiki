@@ -1,10 +1,10 @@
 ## Attributes
 
-* section_name = str
-* option_name = str
-* type = str
-* separator = str
-* max_per_line = int
+* section_name: str
+* option_name: str
+* type: str
+* separator: str
+* max_per_line: int
 
 ## Methods
 
