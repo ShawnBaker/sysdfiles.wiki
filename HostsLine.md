@@ -1,10 +1,14 @@
+## Description
+
+Describes a line within a [HostsFile](HostsFile).
+
 ## Variables
 
-* comments = [str]
-* address = str
-* name = str
-* aliases = [str]
-* comment = str
+* comments - [str]
+* address - str
+* name - str
+* aliases - [str]
+* comment - str
 
 ## Methods
 
