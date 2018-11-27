@@ -1,10 +1,10 @@
 # Attributes
 
-* self.comments = []
-* self.name = ''
-* self.value = ''
-* self.comment = ''
-* self.is_section = False
+* comments = []
+* name = ''
+* value = ''
+* comment = ''
+* is_section = False
 
 # Methods
 
