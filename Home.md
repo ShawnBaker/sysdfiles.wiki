@@ -2,7 +2,7 @@
 
 * AutomountFile
 * HostsFile, HostsLine
-* IniFile, IniLine, IniProperty
+* [IniFile](https://github.com/ShawnBaker/sysdfiles/wiki/IniFile), [IniLine](https://github.com/ShawnBaker/sysdfiles/wiki/IniLine), [IniProperty](https://github.com/ShawnBaker/sysdfiles/wiki/IniProperty)
 * LinkFile
 * MountFile
 * NetworkFile
