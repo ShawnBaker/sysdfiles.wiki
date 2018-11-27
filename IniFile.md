@@ -1,4 +1,4 @@
-## Attributes
+## Variables
 
 * properties - {str: [IniProperty](IniProperty)}
 * file_name - str
