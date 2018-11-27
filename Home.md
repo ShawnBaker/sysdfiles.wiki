@@ -6,7 +6,7 @@
 * LinkFile
 * MountFile
 * NetworkFile
-* PathFile
+* [PathFile](PathFile)
 * ScopeFile
 * ServiceFile
 * SliceFile
