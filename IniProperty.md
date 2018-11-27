@@ -1,6 +1,6 @@
 ## Description
 
-Describes a property as used within [IniFile](IniFile).
+Describes a property within an [IniFile](IniFile).
 
 ## Variables
 
