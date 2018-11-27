@@ -2,10 +2,10 @@
 
 ## Attributes
 
-* self.properties = {name:IniProperty}
-* self.file_name = str
-* self.lines = [IniLine]
-* self.sections = [(IniLine, [IniLine])]
+* properties = {name:IniProperty}
+* file_name = str
+* lines = [IniLine]
+* sections = [(IniLine, [IniLine])]
 
 ## I/O Methods
 
