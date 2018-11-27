@@ -1,7 +1,7 @@
 ## Variables
 
 * file_name - str
-* lines - \[HostsLine\]
+* lines - \[[HostsLine](HostsLine)\]
 
 ## Properties
 
