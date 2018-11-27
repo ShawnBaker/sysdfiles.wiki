@@ -12,5 +12,5 @@
 * SliceFile
 * SocketFile
 * SwapFile
-* TimerFile
+* [TimerFile](TimerFile)
 * [UnitFile](UnitFile)
