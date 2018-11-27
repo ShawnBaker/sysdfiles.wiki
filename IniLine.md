@@ -1,4 +1,4 @@
-# Attributes
+## Attributes
 
 * comments = []
 * name = ''
@@ -6,7 +6,7 @@
 * comment = ''
 * is_section = False
 
-# Methods
+## Methods
 
 * __init__()
 * add_line(full_line)
