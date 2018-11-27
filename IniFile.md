@@ -1,9 +1,9 @@
 ## Attributes
 
-* properties = {str: IniProperty}
-* file_name = str
-* lines = [IniLine]
-* sections = [(IniLine, [IniLine])]
+* properties - {str: IniProperty}
+* file_name - str
+* lines - [IniLine]
+* sections - [(IniLine, [IniLine])]
 
 ## I/O Methods
 
