@@ -1,9 +1,9 @@
 ## Attributes
 
-* properties - {str: IniProperty}
+* properties - {str: [IniProperty](IniProperty)}
 * file_name - str
-* lines - [IniLine]
-* sections - [(IniLine, [IniLine])]
+* lines - \[[IniLine](IniLine)\]
+* sections - \[([IniLine](IniLine), \[[IniLine](IniLine)\])\]
 
 ## I/O Methods
 
