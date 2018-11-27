@@ -1,4 +1,8 @@
-## Attributes
+## Description
+
+Describes a property as used within [IniFile](IniFile).
+
+## Variables
 
 * section_name - str
 * option_name - str
