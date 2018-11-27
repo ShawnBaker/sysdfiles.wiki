@@ -13,3 +13,7 @@
 * path_make_directory - 'b'
 * path_modified - 'l'
 * path_unit
+
+## Methods
+
+* \_\_init\_\_(file_name)
