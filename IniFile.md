@@ -1,13 +1,13 @@
 ## Attributes
 
-* properties = {name:IniProperty}
+* properties = {str: IniProperty}
 * file_name = str
 * lines = [IniLine]
 * sections = [(IniLine, [IniLine])]
 
 ## I/O Methods
 
-* __init__(file_name)
+* \_\_init\_\_(file_name)
 * save(file_name=None)
 * print()
 
@@ -52,6 +52,6 @@
 
 ## Properties
 
-* __getattr__(name)
-* __setattr__(name, value)
+* \_\_getattr\_\_(name)
+* \_\_setattr\_\_(name, value)
 * add_properties(section_name, properties)
