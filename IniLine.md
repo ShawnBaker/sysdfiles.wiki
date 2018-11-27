@@ -1,10 +1,10 @@
 ## Attributes
 
-* comments = []
-* name = ''
-* value = ''
-* comment = ''
-* is_section = False
+* comments = [str]
+* name = str
+* value = str
+* comment = str
+* is_section = bool
 
 ## Methods
 
