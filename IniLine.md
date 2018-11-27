@@ -8,6 +8,6 @@
 
 ## Methods
 
-* __init__()
+* \_\_init\_\_()
 * add_line(full_line)
-* __repr__()
+* \_\_repr\_\_()
