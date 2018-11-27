@@ -7,10 +7,10 @@
 * MountFile
 * NetworkFile
 * [PathFile](PathFile)
-* ScopeFile
+* [ScopeFile](ScopeFile)
 * ServiceFile
 * SliceFile
 * SocketFile
-* SwapFile
+* [SwapFile](SwapFile)
 * [TimerFile](TimerFile)
 * [UnitFile](UnitFile)
