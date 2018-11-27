@@ -17,3 +17,7 @@
 * timer_remain_after_elapse - 'b'
 * timer_unit
 * timer_wake_system - 'b'
+
+## Methods
+
+* \_\_init\_\_(file_name)
