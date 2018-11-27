@@ -127,7 +127,7 @@
   * dhcp_use_timezone - 'b'
   * dhcp_user_class - 'l'
   * dhcp_vendor_class_id
-* ipv6_accept_ra_route
+* ipv6_accept_ra
   * ipv6_accept_ra_route_table - 'i'
   * ipv6_accept_ra_use_domains
   * ipv6_accept_ra_use_dns - 'b'
