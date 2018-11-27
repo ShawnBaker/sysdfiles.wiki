@@ -3,9 +3,9 @@
 * [AutomountFile](AutomountFile)
 * [HostsFile](HostsFile), [HostsLine](HostsLine)
 * [IniFile](IniFile), [IniLine](IniLine), [IniProperty](IniProperty)
-* LinkFile
+* [LinkFile](LinkFile)
 * [MountFile](MountFile)
-* NetworkFile
+* [NetworkFile](NetworkFile)
 * [PathFile](PathFile)
 * [ScopeFile](ScopeFile)
 * [ServiceFile](ServiceFile)
