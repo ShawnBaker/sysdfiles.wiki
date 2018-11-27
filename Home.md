@@ -8,9 +8,9 @@
 * NetworkFile
 * [PathFile](PathFile)
 * [ScopeFile](ScopeFile)
-* ServiceFile
+* [ServiceFile](ServiceFile)
 * [SliceFile](SliceFile)
-* SocketFile
+* [SocketFile](SocketFile)
 * [SwapFile](SwapFile)
 * [TimerFile](TimerFile)
 * [UnitFile](UnitFile)
