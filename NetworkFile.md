@@ -182,4 +182,4 @@
 
 ## Methods
 
-* \_\_init\_\_(file_name)
+* \_\_init\_\_(file_name='')
