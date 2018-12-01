@@ -7,7 +7,7 @@
 
 ## I/O Methods
 
-* \_\_init\_\_(file_name)
+* \_\_init\_\_(file_name='')
 * save(file_name=None)
 * print()
 
