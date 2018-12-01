@@ -1,6 +1,8 @@
 # Classes
 
 * [AutomountFile](AutomountFile)
+* [ConfigFile](ConfigFile)
+* [DeviceFile](DeviceFile)
 * [HostsFile](HostsFile), [HostsLine](HostsLine)
 * [IniFile](IniFile), [IniLine](IniLine), [IniProperty](IniProperty)
 * [LinkFile](LinkFile)
@@ -12,5 +14,6 @@
 * [SliceFile](SliceFile)
 * [SocketFile](SocketFile)
 * [SwapFile](SwapFile)
+* [TargetFile](TargetFile)
 * [TimerFile](TimerFile)
 * [UnitFile](UnitFile)
