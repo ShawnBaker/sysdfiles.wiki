@@ -91,7 +91,7 @@
 
 ## Methods
 
-* \_\_init\_\_(file_name)
+* \_\_init\_\_(file_name='')
 * add_exec_properties(section_name='')
 * add_kill_properties(section_name='')
 * add_resource_control_properties(section_name='')
