@@ -1,7 +1,6 @@
 ## Derived From
 
-* [UnitFile](UnitFile)
-  * [IniFile](IniFile)
+* [IniFile](IniFile)
 
 ## Properties
 
