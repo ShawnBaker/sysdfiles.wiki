@@ -1,14 +1,14 @@
 ## Variables
 
-* properties - {str: [IniProperty](IniProperty)}
 * file_name - str
+* properties - {str: [IniProperty](IniProperty)}
 * lines - \[[IniLine](IniLine)\]
 * sections - \[([IniLine](IniLine), \[[IniLine](IniLine)\])\]
 
 ## I/O Methods
 
 * \_\_init\_\_(file_name='')
-* save(file_name=None)
+* save(file_name='')
 * print()
 
 ## Section Methods
