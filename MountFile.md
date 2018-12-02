@@ -10,12 +10,12 @@
   * add_kill_properties()
   * add_resource_control_properties()
 * mount
-  * mount_directory_mode
-  * mount_force_unmount - 'b'
-  * mount_lazy_unmount - 'b'
-  * mount_options - 'l'
-  * mount_sloppy_options - 'b'
-  * mount_timeout_sec - 'ns'
+  * mount_directory_mode - mode
+  * mount_force_unmount - bool
+  * mount_lazy_unmount - bool
+  * mount_options - list ',' 0
+  * mount_sloppy_options - bool
+  * mount_timeout_sec - seconds
   * mount_type
   * mount_what
   * mount_where
