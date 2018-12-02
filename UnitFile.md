@@ -206,38 +206,38 @@
   * <section>_send_sig_kill - bool
 * add_resource_control_properties(section_name='')
   * replace __<section>__ below with __mount__, __scope__, __service__, __slice__, __socket__ or __swap__ depending on the type of file being accessed
-  * <section>_block_io_accounting - bool
-  * <section>_block_io_device_weight - list '' 1
-  * <section>_block_io_read_bandwidth - list '' 1
-  * <section>_block_io_weight - int
-  * <section>_block_io_write_bandwidth - list '' 1
-  * <section>_cpu_accounting - bool
-  * <section>_cpu_quota
-  * <section>_cpu_shares - int
-  * <section>_cpu_weight - int
-  * <section>_delegate
-  * <section>_device_allow
-  * <section>_device_policy
-  * <section>_io_accounting - bool
-  * <section>_io_device_weight - list '' 1
-  * <section>_io_read_bandwidth_max - list '' 1
-  * <section>_io_read_iops_max - list '' 1
-  * <section>_io_weight - int
-  * <section>_io_write_bandwidth_max - list '' 1
-  * <section>_io_write_iops_max - list '' 1
-  * <section>_ip_accounting - bool
-  * <section>_ip_address_allow - list ' ' 5
-  * <section>_ip_address_deny - list ' ' 5
-  * <section>_memory_accounting - bool
-  * <section>_memory_high - bytes
-  * <section>_memory_limit - bytes
-  * <section>_memory_low - bytes
-  * <section>_memory_max - bytes
-  * <section>_memory_swap_max - bytes
-  * <section>_slice
-  * <section>_startup_block_io_weight - int
-  * <section>_startup_cpu_shares - int
-  * <section>_startup_cpu_weight - int
-  * <section>_startup_io_weight - int
-  * <section>_tasks_accounting - bool
-  * <section>_tasks_max
+  * \<section_name\>_block_io_accounting - bool
+  * \<section_name\>_block_io_device_weight - list '' 1
+  * \<section_name\>_block_io_read_bandwidth - list '' 1
+  * \<section_name\>_block_io_weight - int
+  * \<section_name\>_block_io_write_bandwidth - list '' 1
+  * \<section_name\>_cpu_accounting - bool
+  * \<section_name\>_cpu_quota
+  * \<section_name\>_cpu_shares - int
+  * \<section_name\>_cpu_weight - int
+  * \<section_name\>_delegate
+  * \<section_name\>_device_allow
+  * \<section_name\>_device_policy
+  * \<section_name\>_io_accounting - bool
+  * \<section_name\>_io_device_weight - list '' 1
+  * \<section_name\>_io_read_bandwidth_max - list '' 1
+  * \<section_name\>_io_read_iops_max - list '' 1
+  * \<section_name\>_io_weight - int
+  * \<section_name\>_io_write_bandwidth_max - list '' 1
+  * \<section_name\>_io_write_iops_max - list '' 1
+  * \<section_name\>_ip_accounting - bool
+  * \<section_name\>_ip_address_allow - list ' ' 5
+  * \<section_name\>_ip_address_deny - list ' ' 5
+  * \<section_name\>_memory_accounting - bool
+  * \<section_name\>_memory_high - bytes
+  * \<section_name\>_memory_limit - bytes
+  * \<section_name\>_memory_low - bytes
+  * \<section_name\>_memory_max - bytes
+  * \<section_name\>_memory_swap_max - bytes
+  * \<section_name\>_slice
+  * \<section_name\>_startup_block_io_weight - int
+  * \<section_name\>_startup_cpu_shares - int
+  * \<section_name\>_startup_cpu_weight - int
+  * \<section_name\>_startup_io_weight - int
+  * \<section_name\>_tasks_accounting - bool
+  * \<section_name\>_tasks_max
