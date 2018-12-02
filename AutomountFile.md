@@ -5,8 +5,8 @@
 
 ## Properties
 
-* automount_directory_mode - 'fm'
-* automount_timeout_idle_sec - 'ns'
+* automount_directory_mode - mode
+* automount_timeout_idle_sec - seconds
 * automount_where
 
 ## Methods
