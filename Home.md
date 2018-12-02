@@ -1,7 +1,7 @@
 # Classes
 
 * [AutomountFile](AutomountFile)
-* [ConfigFile](ConfigFile)
+* [ConfFile](ConfFile)
 * [DeviceFile](DeviceFile)
 * [HostsFile](HostsFile), [HostsLine](HostsLine)
 * [IniFile](IniFile), [IniLine](IniLine), [IniProperty](IniProperty)
