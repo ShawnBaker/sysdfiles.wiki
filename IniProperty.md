@@ -13,7 +13,7 @@ Describes a property within an [IniFile](IniFile).
   * __ns__ - number of seconds (ex. '1d 3h 23m 42s')
   * __nb__ - number of bytes (1024 based K, M, G)
   * __bps__ - bits per second (1000 based K, M, G)
-  * __''__, __str__ - string
+  * __str__ - string
   * __other__ - string
 * separator - str
 * max_per_line - int
