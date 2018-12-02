@@ -11,7 +11,7 @@ Describes a property within an [IniFile](IniFile).
   * __b__ - bool (yes, true, 1, no, false, 0)
   * __l__ - list
   * __ns__ - number of seconds (ex. '1d 3h 23m 42s')
-  * __nb__ - number of bytes (1024 based K, M, G)
+  * __nb__ - number of bytes (1024 based K, M, G, T, P, E)
   * __bps__ - bits per second (1000 based K, M, G)
   * __str__ - string
   * __other__ - string
