@@ -11,34 +11,34 @@
   * add_resource_control_properties()
 * service
   * service_bus_name
-  * service_exec_reload - 'l'
-  * service_exec_start - 'l'
-  * service_exec_start_post - 'l'
-  * service_exec_start_pre - 'l'
-  * service_exec_stop - 'l'
-  * service_exec_stop_post - 'l'
-  * service_file_descriptor_store_max - 'i'
-  * service_guess_main_pid - 'b'
-  * service_non_blocking - 'b'
+  * service_exec_reload - list '' 1
+  * service_exec_start - list '' 1
+  * service_exec_start_post - list '' 1
+  * service_exec_start_pre - list '' 1
+  * service_exec_stop - list '' 1
+  * service_exec_stop_post - list '' 1
+  * service_file_descriptor_store_max - int
+  * service_guess_main_pid - bool
+  * service_non_blocking - bool
   * service_notify_access
-  * service_permissions_start_only - 'b'
+  * service_permissions_start_only - bool
   * service_pid_file
-  * service_remain_after_exit - 'b'
+  * service_remain_after_exit - bool
   * service_restart
-  * service_restart_force_exit_status - 'l'
-  * service_restart_prevent_exit_status - 'l'
-  * service_restart_sec - 'ns'
-  * service_root_directory_start_only - 'b'
-  * service_runtime_max_sec - 'ns'
-  * service_sockets - 'l'
-  * service_success_exit_status - 'l'
-  * service_timeout_sec - 'ns'
-  * service_timeout_start_sec - 'ns'
-  * service_timeout_stop_sec - 'ns'
+  * service_restart_force_exit_status - list
+  * service_restart_prevent_exit_status - list
+  * service_restart_sec - seconds
+  * service_root_directory_start_only - bool
+  * service_runtime_max_sec - seconds
+  * service_sockets - list ' ' 3
+  * service_success_exit_status - list
+  * service_timeout_sec - seconds
+  * service_timeout_start_sec - seconds
+  * service_timeout_stop_sec - seconds
   * service_type
   * service_usb_function_descriptors
   * service_usb_function_strings
-  * service_watchdog_sec - 'ns'
+  * service_watchdog_sec - seconds
 
 ## Methods
 
