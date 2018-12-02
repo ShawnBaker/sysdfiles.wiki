@@ -5,13 +5,13 @@
 
 ## Properties
 
-* path_changed - 'l'
-* path_directory_mode
-* path_directory_not_empty - 'l'
-* path_exists - 'l'
-* path_exists_glob - 'l'
-* path_make_directory - 'b'
-* path_modified - 'l'
+* path_directory_mode - mode
+* path_directory_not_empty - list '' 1
+* path_make_directory - bool
+* path_path_changed - list '' 1
+* path_path_exists - list '' 1
+* path_path_exists_glob - list '' 1
+* path_path_modified - list '' 1
 * path_unit
 
 ## Methods
