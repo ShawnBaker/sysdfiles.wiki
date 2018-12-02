@@ -17,3 +17,7 @@
 ## Static Methods
 
 * is_valid_hostname(host_name)
+
+## Constants
+
+* HOSTS_FILE
