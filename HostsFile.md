@@ -11,7 +11,7 @@
 ## Methods
 
 * \_\_init\_\_(file_name=HOSTS_FILE)
-* save(file_name=None)
+* save(file_name='')
 * get_line(address)
 
 ## Static Methods
