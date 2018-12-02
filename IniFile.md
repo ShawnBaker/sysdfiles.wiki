@@ -10,6 +10,7 @@
 * \_\_init\_\_(file_name='')
 * save(file_name='')
 * print()
+* print_properties(section_name='')
 
 ## Section Methods
 
@@ -33,12 +34,14 @@
 * set_int(section_name, option_name, value)
 * get_list(section_name, option_name, separator=' ')
 * set_list(section_name, option_name, value, separator=' ', max_per_line=0)
-* get_sec(section_name, option_name)
+* get_sec(section_name, option_name, default_time_unit=1)
 * set_sec(section_name, option_name, sec)
 * get_nb(section_name, option_name)
 * set_nb(section_name, option_name, nb)
 * get_bps(section_name, option_name)
 * set_bps(section_name, option_name, bps)
+* get_fm(section_name, option_name)
+* set_fm(section_name, option_name, fm)
 
 ## Static Methods
 
@@ -49,6 +52,8 @@
 * nb_to_str(nb)
 * str_to_bps(s)
 * bps_to_str(bps)
+* str_to_fm(s)
+* fm_to_str(bps)
 
 ## Properties
 
