@@ -6,8 +6,8 @@
 ## Properties
 
 * swap_options
-* swap_priority - 'i'
-* swap_timeout_sec - 'ns'
+* swap_priority - int
+* swap_timeout_sec - seconds
 * swap_what
 
 ## Methods
