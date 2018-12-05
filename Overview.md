@@ -1,5 +1,3 @@
-# Overview
-
 This library provides access to the __systemd configuration files__ through a set of Python classes
 that map to the files. With the exception of the __hosts__ file, all of the files are essentially
 [.ini files](https://www.freedesktop.org/software/systemd/man/systemd.syntax.html) that allow multiple
