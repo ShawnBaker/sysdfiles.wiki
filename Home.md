@@ -13,7 +13,6 @@ that map to those files. The basic file types are:
 
 See the [Links](Links) page for more information about these files.
 
-
 The class hierarchy is:
 
 * [HostsFile](HostsFile)
