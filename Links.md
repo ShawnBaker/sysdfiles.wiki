@@ -24,7 +24,7 @@
     [target](https://www.freedesktop.org/software/systemd/man/systemd.target.html),
     [timer](https://www.freedesktop.org/software/systemd/man/systemd.timer.html)
 
-Useful info:
+Useful Info:
 
 * freedesktop.org
   * [home](https://www.freedesktop.org),
