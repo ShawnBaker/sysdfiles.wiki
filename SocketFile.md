@@ -1,3 +1,7 @@
+## Documentation
+
+https://www.freedesktop.org/software/systemd/man/systemd.socket.html
+
 ## Derived From
 
 * [UnitFile](UnitFile)
