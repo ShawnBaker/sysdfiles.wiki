@@ -9,20 +9,20 @@
     [link](https://www.freedesktop.org/software/systemd/man/systemd.link.html),
     [network](https://www.freedesktop.org/software/systemd/man/systemd.network.html),
     [unit](https://www.freedesktop.org/software/systemd/man/systemd.unit.html)
-    * [exec](https://www.freedesktop.org/software/systemd/man/systemd.exec.html),
-      [kill](https://www.freedesktop.org/software/systemd/man/systemd.kill.html),
-      [resource-control](https://www.freedesktop.org/software/systemd/man/systemd.resource-control.html)
-    * [automount](https://www.freedesktop.org/software/systemd/man/systemd.automount.html),
-      [device](https://www.freedesktop.org/software/systemd/man/systemd.device.html),
-      [mount](https://www.freedesktop.org/software/systemd/man/systemd.mount.html),
-      [path](https://www.freedesktop.org/software/systemd/man/systemd.path.html),
-      [scope](https://www.freedesktop.org/software/systemd/man/systemd.scope.html),
-      [service](https://www.freedesktop.org/software/systemd/man/systemd.service.html),
-      [slice](https://www.freedesktop.org/software/systemd/man/systemd.slice.html),
-      [socket](https://www.freedesktop.org/software/systemd/man/systemd.socket.html),
-      [swap](https://www.freedesktop.org/software/systemd/man/systemd.swap.html),
-      [target](https://www.freedesktop.org/software/systemd/man/systemd.target.html),
-      [timer](https://www.freedesktop.org/software/systemd/man/systemd.timer.html)
+  * [exec](https://www.freedesktop.org/software/systemd/man/systemd.exec.html),
+    [kill](https://www.freedesktop.org/software/systemd/man/systemd.kill.html),
+    [resource-control](https://www.freedesktop.org/software/systemd/man/systemd.resource-control.html)
+  * [automount](https://www.freedesktop.org/software/systemd/man/systemd.automount.html),
+    [device](https://www.freedesktop.org/software/systemd/man/systemd.device.html),
+    [mount](https://www.freedesktop.org/software/systemd/man/systemd.mount.html),
+    [path](https://www.freedesktop.org/software/systemd/man/systemd.path.html),
+    [scope](https://www.freedesktop.org/software/systemd/man/systemd.scope.html),
+    [service](https://www.freedesktop.org/software/systemd/man/systemd.service.html),
+    [slice](https://www.freedesktop.org/software/systemd/man/systemd.slice.html),
+    [socket](https://www.freedesktop.org/software/systemd/man/systemd.socket.html),
+    [swap](https://www.freedesktop.org/software/systemd/man/systemd.swap.html),
+    [target](https://www.freedesktop.org/software/systemd/man/systemd.target.html),
+    [timer](https://www.freedesktop.org/software/systemd/man/systemd.timer.html)
 
 Useful info:
 
