@@ -1,10 +1,10 @@
-## Derived From
-
-* [ValueFile](ValueFile)
-
 ## Documentation
 
 https://www.freedesktop.org/software/systemd/man/hostname.html
+
+## Derived From
+
+* [ValueFile](ValueFile)
 
 ## Methods
 
