@@ -1,10 +1,10 @@
-## Derived From
-
-* [VarsFile](VarsFile)
-
 ## Documentation
 
 https://www.freedesktop.org/software/systemd/man/os-release.html
+
+## Derived From
+
+* [VarsFile](VarsFile)
 
 ## Properties
 
