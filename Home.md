@@ -7,13 +7,12 @@ that map to those files. The basic file types are:
   * machine-id and os-release
 * files containing host addresses, names and aliases
   * hosts
-* [.ini files](https://www.freedesktop.org/software/systemd/man/systemd.syntax.html)
-  that allow multiple entries with the same name
+* .ini files that allow multiple entries with the same name
 	* conf, link, network and unit files
 	* automount, device, mount, path, scope, service, slice, socket, swap, target and timer files
 
-All of the file values (properties) are derived from the documentation at
-[freedesktop.org](https://www.freedesktop.org).
+See the [Links](Links) page for more information about these files.
+
 
 The class hierarchy is:
 
