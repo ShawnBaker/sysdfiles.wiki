@@ -27,7 +27,7 @@
 Useful info:
 
 * freedesktop.org
-  * [home](https://www.freedesktop.org/software/systemd/man/index.html),
+  * [home](https://www.freedesktop.org),
     [systemd](https://www.freedesktop.org/wiki/Software/systemd)
 * 0pointer.de
   * [system docs](http://0pointer.de/blog/projects/systemd-docs.html),
