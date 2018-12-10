@@ -1,3 +1,7 @@
+## Documentation
+
+https://www.freedesktop.org/software/systemd/man/systemd.link.html
+
 ## Derived From
 
 * [IniFile](IniFile)
