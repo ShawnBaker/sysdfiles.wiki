@@ -1,33 +1,34 @@
-* https://www.freedesktop.org/software/systemd/man/systemd.syntax.html
-* https://www.freedesktop.org/software/systemd/man/systemd-system.conf.html
-* https://www.freedesktop.org/software/systemd/man/systemd.exec.html
-* https://www.freedesktop.org/software/systemd/man/systemd.kill.html
-* https://www.freedesktop.org/software/systemd/man/systemd.resource-control.html
-* https://www.freedesktop.org/software/systemd/man/systemd.scope.html
-* https://www.freedesktop.org/software/systemd/man/systemd.slice.html
-* https://www.freedesktop.org/software/systemd/man/systemd.timer.html
-* https://www.freedesktop.org/software/systemd/man/systemd.path.html
-* https://www.freedesktop.org/software/systemd/man/systemd.target.html
-* https://www.freedesktop.org/software/systemd/man/systemd.swap.html
-* https://www.freedesktop.org/software/systemd/man/systemd.automount.html
-* https://www.freedesktop.org/software/systemd/man/systemd.mount.html
-* https://www.freedesktop.org/software/systemd/man/systemd.device.html
-* https://www.freedesktop.org/software/systemd/man/systemd.socket.html
-* https://www.freedesktop.org/software/systemd/man/systemd.service.html
-* https://www.freedesktop.org/software/systemd/man/systemd.unit.html
-* https://www.freedesktop.org/software/systemd/man/systemd.link.html
-* https://www.freedesktop.org/software/systemd/man/systemd.network.html
+[man pages](https://www.freedesktop.org/software/systemd/man):
 
-add support for files:
+* [hostname](https://www.freedesktop.org/software/systemd/man/hostname.html)
+* [ini](https://www.freedesktop.org/software/systemd/man/systemd.syntax.html)
+* [conf](https://www.freedesktop.org/software/systemd/man/systemd-system.conf.html)
+* [link](https://www.freedesktop.org/software/systemd/man/systemd.link.html)
+* [network](https://www.freedesktop.org/software/systemd/man/systemd.network.html)
+* [unit](https://www.freedesktop.org/software/systemd/man/systemd.unit.html)
+  * [exec](https://www.freedesktop.org/software/systemd/man/systemd.exec.html)
+  * [kill](https://www.freedesktop.org/software/systemd/man/systemd.kill.html)
+  * [resource-control](https://www.freedesktop.org/software/systemd/man/systemd.resource-control.html)
+  * [automount](https://www.freedesktop.org/software/systemd/man/systemd.automount.html)
+  * [device](https://www.freedesktop.org/software/systemd/man/systemd.device.html)
+  * [mount](https://www.freedesktop.org/software/systemd/man/systemd.mount.html)
+  * [path](https://www.freedesktop.org/software/systemd/man/systemd.path.html)
+  * [scope](https://www.freedesktop.org/software/systemd/man/systemd.scope.html)
+  * [service](https://www.freedesktop.org/software/systemd/man/systemd.service.html)
+  * [slice](https://www.freedesktop.org/software/systemd/man/systemd.slice.html)
+  * [socket](https://www.freedesktop.org/software/systemd/man/systemd.socket.html)
+  * [swap](https://www.freedesktop.org/software/systemd/man/systemd.swap.html)
+  * [target](https://www.freedesktop.org/software/systemd/man/systemd.target.html)
+  * [timer](https://www.freedesktop.org/software/systemd/man/systemd.timer.html)
+* [machine-id](https://www.freedesktop.org/software/systemd/man/machine-id.html)
+* [machine-info](https://www.freedesktop.org/software/systemd/man/machine-info.html)
+* [os-release](https://www.freedesktop.org/software/systemd/man/os-release.html)
 
-* https://www.freedesktop.org/software/systemd/man/hostname.html
-* https://www.freedesktop.org/software/systemd/man/machine-id.html
-* https://www.freedesktop.org/software/systemd/man/machine-info.html
-* https://www.freedesktop.org/software/systemd/man/os-release.html
+Useful info:
 
-useful info
-
-* https://www.freedesktop.org/wiki/Software/systemd
-* https://www.freedesktop.org/software/systemd/man/index.html
-* http://0pointer.de/blog/projects/systemd-docs.html
-* http://0pointer.de/blog/projects/the-new-configuration-files
+* freedesktop.org
+  * [home](https://www.freedesktop.org/software/systemd/man/index.html)
+  * [systemd](https://www.freedesktop.org/wiki/Software/systemd)
+* 0pointer.de
+  * [system docs](http://0pointer.de/blog/projects/systemd-docs.html)
+  * [new config files](http://0pointer.de/blog/projects/the-new-configuration-files)
