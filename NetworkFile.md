@@ -1,3 +1,7 @@
+## Documentation
+
+https://www.freedesktop.org/software/systemd/man/systemd.network.html
+
 ## Derived From
 
 * [IniFile](IniFile)
