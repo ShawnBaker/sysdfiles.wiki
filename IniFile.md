@@ -1,3 +1,7 @@
+## Documentation
+
+https://www.freedesktop.org/software/systemd/man/systemd.syntax.html
+
 ## Variables
 
 * file_name - str
