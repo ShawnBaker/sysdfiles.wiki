@@ -1,3 +1,7 @@
+## Documentation
+
+https://www.freedesktop.org/software/systemd/man/systemd.automount.html
+
 ## Derived From
 
 * [UnitFile](UnitFile)
