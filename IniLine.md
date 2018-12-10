@@ -7,7 +7,6 @@ Describes a line within an [IniFile](IniFile).
 * comments - [str]
 * name - str
 * value - str
-* comment - str
 * is_section - bool
 
 ## Methods
